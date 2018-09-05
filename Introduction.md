@@ -7,3 +7,6 @@ I am going to make a simple eCommerce application with the stack of
 * express
 * mongodb
 * front end
+```javascript
+console.log(`Hello World`);
+```
