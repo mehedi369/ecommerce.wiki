@@ -1,2 +1,2 @@
-Abdullah Al Mehedi
-[My other accounts](https://github.com/mehedi432)
+By Abdullah Al Mehedi
+[Other account](https://github.com/mehedi432)
